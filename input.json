@@ -1,0 +1,42 @@
+{
+  "cdb": "PIPE288_Mx_1000.cdb",
+
+  "coplanar": false,
+  "straight_ref_dir": null,
+
+  "nb_fourier": 4,
+  "npg": 3,
+  "nb_layer": 2,
+  "nb_sect": 15,
+
+  "extend_clamp_full_block": true,
+
+  "manual": {
+    "fix_node": null,
+    "load_node": null,
+    "loads": {
+      "FX": 0.0,
+      "FY": 0.0,
+      "FZ": 0.0,
+      "MX": 0.0,
+      "MY": 0.0,
+      "MZ": 0.0
+    }
+  },
+
+  "plastic": {
+    "n_steps": 20,
+    "load_factor_final": 1.0,
+    "max_iter": 25,
+
+    "tol_res": 1e-6,
+    "tol_du": 1e-9,
+
+    "use_cutback": true,
+    "max_cutbacks": 8,
+
+    "assumption": "plane_stress",
+    "plane_stress_tol": 1e-8,
+    "plane_stress_max_iter": 25
+  }
+}
